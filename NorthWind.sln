@@ -13,6 +13,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.Frameworks And Drivers", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.Entities", "NorthWind.Sales.Entities\NorthWind.Sales.Entities.csproj", "{1612186B-F185-4B9F-93B2-2D4055CD377D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NorthWind.Sales.Backend.BusinessObjects", "NorthWind.Sales.Backend.BusinessObjects\NorthWind.Sales.Backend.BusinessObjects.csproj", "{61012E7F-50AA-4ED9-BF56-E846205EA1F1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,12 +25,17 @@ Global
 		{1612186B-F185-4B9F-93B2-2D4055CD377D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1612186B-F185-4B9F-93B2-2D4055CD377D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1612186B-F185-4B9F-93B2-2D4055CD377D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{61012E7F-50AA-4ED9-BF56-E846205EA1F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61012E7F-50AA-4ED9-BF56-E846205EA1F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61012E7F-50AA-4ED9-BF56-E846205EA1F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61012E7F-50AA-4ED9-BF56-E846205EA1F1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{1612186B-F185-4B9F-93B2-2D4055CD377D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{61012E7F-50AA-4ED9-BF56-E846205EA1F1} = {A3EEE24C-6B1A-49DA-BC95-3F478FF7FBA2}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {B28773A3-287A-435D-B4B4-C267D6753DAF}
